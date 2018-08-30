@@ -23,3 +23,11 @@ We want this to be a simple demonstration as to how to make a good web applicati
 
 - Demonstrate _in the page_ the techniques used to make it accessible, etc
 - Progressive enhancement
+
+## Other goals
+
+Best in class in all ways
+
+- Automated tests
+- CI/CD
+- Deployment
