@@ -8,7 +8,7 @@ A HTTP server which is as complicated as it needs to be (i.e which is not very).
 
 ## Frontend 
 
-Alsos complicated as it needs to be! Accessible, performant and semantic. So it works in _all_ browsers (yes Lynx). Best in class, for everyone. 
+Also as complicated as it needs to be! Accessible, performant and semantic. So it works in _all_ browsers (yes Lynx). Best in class, for everyone. 
 
 ## Secondary goals
 
